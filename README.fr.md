@@ -40,6 +40,8 @@ C'est ce qui se passe dans un appel avec Claude : un assistant vocal transcrit c
 
 **Skydive**, sorti le 14 décembre 2026 dans l'application ChatGPT pour Mac, laisse ChatGPT voir l'écran et se servir de l'ordinateur pendant qu'on lui parle. OpenAI annonce qu'il va 17 à 26 fois plus vite que son ancien mode « computer use ». Il demande une confirmation avant d'envoyer un message ou d'effacer définitivement un fichier. Une version Windows est en préparation.
 
+**Les copies libres de Skydive.** Skydive est fermé, et son prix (abonnement Pro à 100 $ par mois selon la presse) comme son absence en Europe ont lancé des copies libres en quelques jours. Elles reproduisent le principe (montrer l'écran, parler, agir avant la fin de la phrase), pas le code. **OpenSky** (saadkamal, créé le 14/12, 5 638 étoiles le 18/12) est une application pour Mac, Windows et Linux, signée et notarisée par Apple. Elle marche avec un compte ChatGPT, une clé API, un serveur à soi (Ollama par exemple), ou **entièrement sur l'ordinateur** : un modèle de vision de 1,9 Go téléchargé une fois, et la transcription Whisper incluse, sans compte ni connexion. **Freefall** a été écrit en une trentaine de minutes avec Skydive lui-même et a dépassé 6 300 étoiles. Un compte sur X accuse OpenAI d'avoir repris une idée publiée des mois plus tôt par Mercury Agent sous le nom d'Optimus ; OpenAI n'a pas répondu, et rien ne montre une reprise de code. Selon une mesure publiée, Skydive réagit à un changement d'écran en environ 0,5 seconde, les copies libres en plus d'une seconde.
+
 ## 3. Qui est le meilleur ?
 
 Artificial Analysis fait voter des gens à l'aveugle sur des conversations avec des agents vocaux. Classement lu le 18 décembre 2026 au soir :
@@ -79,7 +81,7 @@ Pour avoir une conversation à deux voix avec Claude Code, des développeurs ont
 
 | Projet | Voix devant | Ce qu'il faut | Remarque |
 |---|---|---|---|
-| Jev-Interaction | chaîne, voix au choix (dont locale) | plugin Claude Code | 250 étoiles ; gère les « mm-hm » et les silences |
+| Jev-Interaction | chaîne, voix au choix (dont locale) | plugin Claude Code | 250 étoiles ; gère les « mm-hm » et les silences ; ces décisions passent par un service en ligne payant (Jev, 0,042 $ par million de jetons) |
 | icode-dive | Gemini Live ou Qwen-Omni | se présente comme une alternative libre à Skydive | 561 étoiles, très actif |
 | OpenLive | tout en local (détection, transcription, voix) | Claude Code par le protocole ACP | 448 étoiles, licence MIT annoncée |
 | GPT-VoiceCoding | GPT-Live sur abonnement ChatGPT | Codex connecté, macOS | 91 étoiles |
@@ -101,7 +103,7 @@ En local, des modèles ouverts savent écouter, regarder et parler :
 - **Qwen3-Omni 30B-A3B** (Alibaba, septembre 2025) ;
 - **LFM3-Omni-2B** (Liquid AI, octobre 2026), très léger, parle français ; licence maison de Liquid AI, à lire avant tout usage commercial.
 
-Pour l'équivalent de Skydive (parler à l'ordinateur pendant qu'il agit à l'écran), deux projets libres existent : **icode-dive**, qui ajoute la voix à Claude Code et à d'autres agents de code, et **open-skydive**, qui envoie la voix et la vidéo de l'écran à Gemini Live ou à OpenAI Realtime et peut s'appuyer sur un modèle local. Aucun des deux n'a été testé ici.
+Pour l'équivalent de Skydive (parler à l'ordinateur pendant qu'il agit à l'écran), voir les copies libres en section 2 : **OpenSky** est la seule trouvée qui tourne entièrement sans connexion. **icode-dive** ajoute la voix à Claude Code mais demande un modèle temps réel en ligne (Qwen-Omni ou Gemini Live) ; **open-skydive** envoie la voix et la vidéo de l'écran à Gemini Live ou à OpenAI Realtime.
 
 Ces modèles ouverts pensent avec leur propre cerveau : ils ne savent pas piloter Claude Code ni vos fichiers sans un montage autour. Aucun n'a été mesuré pour ce guide.
 
@@ -137,6 +139,7 @@ cmux (Manaflow) est un terminal pour Mac pensé pour les agents de code. Sa vers
 - xAI, [Grok Voice Agent API](https://x.ai/news/grok-voice-agent-api) ; [eesel](https://www.eesel.ai/blog/grok-voice-3-pricing) pour le tarif plus récent
 - Anthropic : [dictée de Claude Code](https://code.claude.com/docs/en/voice-dictation) ; [TechCrunch, voix de Claude, 17/12/2026](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
 - Passerelles : [Jev-Interaction](https://github.com/native-bond-lab/Jev-Interaction), [icode-dive](https://github.com/icodehq/icode-dive), [OpenLive](https://github.com/katipally/openlive), [GPT-VoiceCoding](https://github.com/Simon-AI-coding/GPT-VoiceCoding), [opencode-gpt-live](https://github.com/malhashemi/opencode-gpt-live), [Full-Duplex Code](https://github.com/wedgeCountry/full_duplex_code), [paul-voice](https://github.com/jplot/brain-vocal), [duck_talk](https://github.com/dhuynh95/duck_talk), [open-skydive](https://github.com/rikinshah787/open-skydive)
+- [OpenSky](https://github.com/saadkamal/opensky) et [son mode local](https://github.com/saadkamal/opensky/blob/main/docs/local.md) ; [36Kr](https://eu.36kr.com/en/p/4114212328785665) et [Shovels & Signals](https://shovelssignals.beehiiv.com/p/openai-charges-100-month-for-skydive-and-won-t-sell-it-in-europe-of-course-github-cloned-it) : copies libres de Skydive ; [GitHub Projects sur X](https://x.com/GithubProjects/status/2132873642174447686) : accusation à propos de Mercury Agent ; [TypeSafe](https://typesafe.ai/pricing) : prix du service Jev
 - Modèles ouverts : [MiniCPM-o 4.5](https://huggingface.co/openbmb/MiniCPM-o-4_5), [Qwen3-Omni](https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct), [LFM3-Omni-2B](https://huggingface.co/LiquidAI/LFM3-Omni-2B)
 - cmux : [GitHub](https://github.com/manaflow-ai/cmux), [demande de mode vocal](https://github.com/manaflow-ai/cmux/issues/33704), [demande Windows](https://github.com/manaflow-ai/cmux/issues/1012), annonce de la v2.0.0 sur le Discord Manaflow (17/12/2026)
 
