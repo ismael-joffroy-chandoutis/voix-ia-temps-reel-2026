@@ -89,7 +89,13 @@ To get a two-voice conversation with Claude Code, developers have built bridges.
 | paul-voice | local chain, French and English | Apple Silicon Mac | you can cut the voice off by talking, no headphones |
 | duck_talk | Gemini Live | Gemini key | older (September 2026) |
 
-Stars counted on 18 December 2026. Only one was tried for this guide: **paul-voice**, on 18 December 2026 on an M5 Pro Mac, with a question recorded in French. The transcription was exact, the spoken answer in French, and the first word of the answer came 1.8 seconds after the end of the question. To make it work, one library had to be pinned (`tokenizers` below version 1.0), whose new version broke the voice. The others were not tested.
+Stars counted on 18 December 2026. Two were tried for this guide, on an M5 Pro Mac.
+
+**paul-voice**, on 18 December 2026. With a question recorded in French, the transcription was exact, the spoken answer in French, and the first word came 1.8 seconds after the end of the question. One library had to be pinned (`tokenizers` below version 1.0), whose new version broke the voice. In real use, three flaws showed up: it read command lines aloud (fixable), it looped asking again for permission, and above all **it works in its own window, with its own hidden agents**, not in the Claude Code session you are looking at. That last point is by design: it suits chatting, not steering the session on screen.
+
+**Jev-Interaction**, on the night of 18 to 19 December 2026. It installs as an extension of the visible Claude Code session: what you say arrives in that session, and everything stays on screen. It accepts local transcription and voice through its "OpenAI-compatible" option: here, Kyutai `stt-1b-en_fr` transcription (French and English) and Kyutai Pocket TTS voice in French, both on the Mac. First test: French was understood, answers came fast, and it slipped in "mm-hm" while you spoke. Three caveats. Its default character speaks English: it needs a French profile. A local voice does not switch language mid-sentence, so an English answer comes out in the French voice. And it hears everything in the room: another artificial voice running nearby scrambles the conversation, so use headphones and one voice at a time. The judge that decides when to speak is still a paid online service: the four-minute test called it 30 times; the real cost is not yet read.
+
+The others were not tested. Note that a dictation app such as VoiceInk only does half the job: it turns voice into text, but does not answer aloud.
 
 **A trap if you build it yourself**: Google asks that tools called during a Duplex conversation answer within 15 to 20 seconds. A long Claude Code task must therefore run in the background: the voice says "on it", then gives the result when it arrives.
 
