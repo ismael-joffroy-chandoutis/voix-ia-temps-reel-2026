@@ -89,7 +89,7 @@ Pour avoir une conversation à deux voix avec Claude Code, des développeurs ont
 | paul-voice | chaîne locale, français et anglais | Mac Apple Silicon | on peut couper la voix en parlant, sans casque |
 | duck_talk | Gemini Live | clé Gemini | ancien (septembre 2026) |
 
-Aucun n'a été testé pour ce guide. Les étoiles sont relevées le 18 décembre 2026.
+Les étoiles sont relevées le 18 décembre 2026. Un seul a été essayé pour ce guide : **paul-voice**, le 18 décembre 2026 sur un Mac à puce M5 Pro, avec une question enregistrée en français. La transcription était exacte, la réponse parlée en français, et le premier mot de la réponse est arrivé 1,8 seconde après la fin de la question. Pour le faire marcher, il a fallu fixer une bibliothèque (`tokenizers` sous la version 1.0), dont la nouvelle version cassait la voix. Les autres n'ont pas été testés.
 
 **Un piège à connaître si l'on construit soi-même** : Google demande que les outils appelés pendant une conversation Duplex répondent en moins de 15 à 20 secondes. Une tâche longue de Claude Code doit donc être lancée en arrière-plan : la voix répond « c'est parti », puis donne le résultat quand il arrive.
 

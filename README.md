@@ -89,7 +89,7 @@ To get a two-voice conversation with Claude Code, developers have built bridges.
 | paul-voice | local chain, French and English | Apple Silicon Mac | you can cut the voice off by talking, no headphones |
 | duck_talk | Gemini Live | Gemini key | older (September 2026) |
 
-None was tested for this guide. Stars counted on 18 December 2026.
+Stars counted on 18 December 2026. Only one was tried for this guide: **paul-voice**, on 18 December 2026 on an M5 Pro Mac, with a question recorded in French. The transcription was exact, the spoken answer in French, and the first word of the answer came 1.8 seconds after the end of the question. To make it work, one library had to be pinned (`tokenizers` below version 1.0), whose new version broke the voice. The others were not tested.
 
 **A trap if you build it yourself**: Google asks that tools called during a Duplex conversation answer within 15 to 20 seconds. A long Claude Code task must therefore run in the background: the voice says "on it", then gives the result when it arrives.
 
